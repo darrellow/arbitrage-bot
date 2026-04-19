@@ -1,4 +1,4 @@
-import { getAddress, parseEther, parseUnits } from "ethers";
+import { getAddress, parseUnits } from "ethers";
 import type { Intermediate } from "./market/index.js";
 
 type Env = Record<string, string | undefined>;
@@ -60,4 +60,4 @@ export function readConfig(mode: Mode, env: Env = process.env) {
 }
 
 export type Config = ReturnType<typeof readConfig>;
-export const demoBaseFee = parseEther("0.000000001");
+export const demoBaseFee = parseUnits("1", "gwei");
